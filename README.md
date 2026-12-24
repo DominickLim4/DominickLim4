@@ -1,79 +1,30 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DominickLim4/DominickLim4/output/azulejo-dark.svg">
+  <img src="https://raw.githubusercontent.com/DominickLim4/DominickLim4/output/azulejo-light.svg" width="100%" alt="Dominick Lima, painted on a wall of blue and white Portuguese tiles. Below the name, each tile is one day of GitHub contributions.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=220&section=header&text=Dominickk%20Lima&fontSize=71&fontColor=c9d1d9&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20S%C3%A3o%20Lu%C3%ADs%2C%20MA&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<br>
+<br>
 
-<br/>
+**Fullstack developer in São Luís, Brazil.**<br>
+I build web products from the database to the interface, mostly with Django, React, TypeScript and PostgreSQL. Available for work.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=8b949e&center=true&vCenter=true&width=720&lines=Django+%E2%80%A2+React+%E2%80%A2+PostgreSQL+%E2%80%A2+Microservices;Scalable+APIs+with+clean+architecture+%26+DDD;Docker+%E2%80%A2+Jenkins+%E2%80%A2+CI%2FCD;Fullstack+Developer" alt="typing"/>
+[Email](mailto:dominicklimadominici@gmail.com) &nbsp; [LinkedIn](https://www.linkedin.com/in/dominicklim4)
 
-<br/><br/>
+<br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=DominickLim4&style=flat-square&color=656d76&label=PROFILE+VIEWS)
-&nbsp;
-![Followers](https://img.shields.io/github/followers/DominickLim4?style=flat-square&color=656d76&label=FOLLOWERS)
-&nbsp;
-![Status](https://img.shields.io/badge/STATUS-AVAILABLE-3fb950?style=flat-square&labelColor=161b22)
+**[Iztu](https://dominicklim4.github.io/iztu/)**<br>
+A study app for notes, coding problems and spaced repetition. Works offline and keeps everything in plain files.
 
-</div>
+**[ProfApoia](https://github.com/DominickLim4/hackathon-pos-fullstack-dominick)**<br>
+Helps public school teachers create, review and publish lesson kits. Hackathon MVP in Django and React.
 
-<br/>
+**[Simulado DETRAN](https://github.com/DominickLim4/simulador-prova-detran)**<br>
+A timed practice test for the Brazilian driving theory exam, with explanations and a full review at the end.
 
-## 📄 &nbsp; About
+**[Cartão de Natal](https://github.com/DominickLim4/cartao-de-natal)**<br>
+A Christmas present to unwrap in the browser, in 3D.
 
-```yaml
-name:        Dominick Lima
-role:        Fullstack Developer
-location:    São Luís, MA — Brazil 🇧🇷
-focus:       Microservices Architecture & Scalable APIs
-loading:      ████████████████████░░ 95%
-```
+<br>
 
-<br/>
-
-## ⚡ &nbsp; Stack
-
-<div align="center">
-
-[![Languages & Backend](https://skillicons.dev/icons?i=py,ts,js,nodejs,django,fastapi,flask,express,react,vue&theme=dark&perline=10)](https://skillicons.dev)
-
-[![Databases, DevOps & Tools](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,githubactions,vscode,postman,figma,notion&theme=dark&perline=10)](https://skillicons.dev)
-
-</div>
-
-<br/>
-
-## 📊 &nbsp; Stats
-
-<div align="center">
-
-<img height="175" src="https://streak-stats.demolab.com/?user=DominickLim4&hide_border=true&background=00000000&stroke=21262d&ring=c9d1d9&fire=8b949e&currStreakLabel=c9d1d9&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=8b949e&dates=656d76"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=DominickLim4&theme=onedark&no-frame=true&no-bg=true&column=4&row=2&margin-w=8&margin-h=8"/>
-
-</div>
-
-<br/>
-
-## 🐍 &nbsp; Contributions
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/DominickLim4/DominickLim4/output/github-snake-dark.svg" alt="snake animation" width="100%"/>
-
-</div>
-
-<br/>
-
-## 📬 &nbsp; Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dominicklimadominici@gmail.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DominickLim4)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dominicklim4)
-
-</div>
+<sub>São Luís is known for its tiled façades, so my contribution graph is a wall of azulejos: one tile per day, 26 weeks, more paint on busier days. It gets [redrawn every night](.github/azulejo.mjs).</sub>
