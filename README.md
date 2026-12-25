@@ -5,7 +5,7 @@
 <img src=".github/icons/tree.svg" width="32" align="absmiddle" alt=""> &nbsp;**Dominick Lima**
 
 Fullstack developer in São Luís, Brazil.<br>
-Django, React, TypeScript and PostgreSQL.
+Django, React, TypeScript, PostgreSQL, Docker, Microservices.
 
 <br>
 
