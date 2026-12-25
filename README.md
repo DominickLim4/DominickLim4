@@ -11,7 +11,7 @@ Django, React, TypeScript and PostgreSQL.
 
 <img src=".github/icons/gift.svg" width="24" align="absmiddle" alt=""> &nbsp;[Cartão de Natal](https://github.com/DominickLim4/cartao-de-natal) &nbsp;a present to unwrap in 3D
 
-<img src=".github/icons/chicken.svg" width="24" align="absmiddle" alt=""> &nbsp;[Stardew Wiki](https://dominicklim4.github.io/stardew-wiki/) &nbsp;a fan made stardew valley wiki
+<img src=".github/icons/tree.svg" width="24" align="absmiddle" alt=""> &nbsp;[Stardew Wiki](https://dominicklim4.github.io/stardew-wiki/) &nbsp;a fan made stardew valley wiki
 
 <img src=".github/icons/notebook.svg" width="24" align="absmiddle" alt=""> &nbsp;[Iztu](https://dominicklim4.github.io/iztu/) &nbsp;a study app that works offline
 
